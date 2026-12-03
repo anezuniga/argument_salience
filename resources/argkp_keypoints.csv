@@ -1,0 +1,244 @@
+key_point_id,topic_idx,kp_idx,topic,key_point,stance
+kp_0_0,0,0,Assisted suicide should be a criminal offence,Assisted suicide allows people to solicit someone to die to their own benefit,1
+kp_0_1,0,1,Assisted suicide should be a criminal offence,Assisted suicide gives dignity to the person that wants to commit it,-1
+kp_0_2,0,2,Assisted suicide should be a criminal offence,Assisted suicide is akin to killing someone,1
+kp_0_3,0,3,Assisted suicide should be a criminal offence,Assisted suicide reduces suffering,-1
+kp_0_4,0,4,Assisted suicide should be a criminal offence,Assisted suicide should not be allowed because many times people can still get better,1
+kp_0_5,0,5,Assisted suicide should be a criminal offence,Assisted suicide violates the doctor's role,1
+kp_0_6,0,6,Assisted suicide should be a criminal offence,People do not have the right to self-harm/harm others,1
+kp_0_7,0,7,Assisted suicide should be a criminal offence,People should have the freedom to choose to end their life,-1
+kp_0_8,0,8,Assisted suicide should be a criminal offence,People who are ill do not have clear judgement and are in need of help,1
+kp_0_9,0,9,Assisted suicide should be a criminal offence,The terminally ill would benefit from assisted suicide,-1
+kp_1_0,1,0,Homeschooling should be banned,Homeschooling is often the best option for catering for the needs of exceptional/religious/ill/disabled students.,-1
+kp_1_1,1,1,Homeschooling should be banned,Homeschools can be personalized to the child's pace/needs,-1
+kp_1_2,1,2,Homeschooling should be banned,Homeschools cannot be regulated/standardized,1
+kp_1_3,1,3,Homeschooling should be banned,Mainstream schools are essential to develop social skills,1
+kp_1_4,1,4,Homeschooling should be banned,Mainstream schools are of higher educational quality,1
+kp_1_5,1,5,Homeschooling should be banned,Mainstream schools have a lot of violence/bullying,-1
+kp_1_6,1,6,Homeschooling should be banned,Parents are not qualified as teachers,1
+kp_1_7,1,7,Homeschooling should be banned,Parents should be permitted to choose the education of their children,-1
+kp_1_8,1,8,Homeschooling should be banned,Parents will have more ability to pay-attention/educate their child,-1
+kp_1_9,1,9,Homeschooling should be banned,The home is a good learning environment,-1
+kp_2_0,2,0,The vow of celibacy should be abandoned,Celibacy allows a priest to focus on God,-1
+kp_2_1,2,1,The vow of celibacy should be abandoned,Celibacy is a strong religious belief,-1
+kp_2_2,2,2,The vow of celibacy should be abandoned,Celibacy is outdated,1
+kp_2_3,2,3,The vow of celibacy should be abandoned,Celibacy is too pressuring/diffcult,1
+kp_2_4,2,4,The vow of celibacy should be abandoned,Celibacy is unhealthy/unnatural,1
+kp_2_5,2,5,The vow of celibacy should be abandoned,Celibacy leads to wrong sexual behaviour,1
+kp_2_6,2,6,The vow of celibacy should be abandoned,Celibacy makes the priests to be perceived as holy,-1
+kp_2_7,2,7,The vow of celibacy should be abandoned,Celibacy reduces the pool of people wanting to become priests,1
+kp_2_8,2,8,The vow of celibacy should be abandoned,Priests choose to be celibates,-1
+kp_2_9,2,9,The vow of celibacy should be abandoned,Religious experiences and traditions should be maintained,-1
+kp_2_10,2,10,The vow of celibacy should be abandoned,Removing celibacy could lead to sexually reckless acts,-1
+kp_3_0,3,0,We should abandon marriage,Marriage benefits children,-1
+kp_3_1,3,1,We should abandon marriage,"Marriage is important for people, either generally or because of religious/traditional reasons",-1
+kp_3_2,3,2,We should abandon marriage,Marriage makes people happy,-1
+kp_3_3,3,3,We should abandon marriage,Marriage makes the couple closer,-1
+kp_3_4,3,4,We should abandon marriage,Marriage preserves norms that are harmful for women,1
+kp_3_5,3,5,We should abandon marriage,Marriage provides important financial benefits,-1
+kp_3_6,3,6,We should abandon marriage,Marriages are unstable,1
+kp_3_7,3,7,We should abandon marriage,Marriages tie up people with unfair obligations,1
+kp_3_8,3,8,We should abandon marriage,Most of the advantages of marriage are achieved by a monogamous relationship,1
+kp_4_0,4,0,We should abandon the use of school uniform,Children can still express themselves using other means,-1
+kp_4_1,4,1,We should abandon the use of school uniform,School uniform harms learning/creativity,1
+kp_4_2,4,2,We should abandon the use of school uniform,School uniform is harming the student's self expression,1
+kp_4_3,4,3,We should abandon the use of school uniform,School uniform reduces bullying,-1
+kp_4_4,4,4,We should abandon the use of school uniform,School uniforms are expensive,1
+kp_4_5,4,5,We should abandon the use of school uniform,School uniforms are often uncomfortable/sexist,1
+kp_4_6,4,6,We should abandon the use of school uniform,School uniforms create a sense of equality/unity,-1
+kp_4_7,4,7,We should abandon the use of school uniform,School uniforms encourage discipline or focus on learning,-1
+kp_4_8,4,8,We should abandon the use of school uniform,School uniforms increase conformity or harm individuality,1
+kp_4_9,4,9,We should abandon the use of school uniform,School uniforms saves costs,-1
+kp_5_0,5,0,We should abolish capital punishment,State-sanctioned killing is principally wrong,1
+kp_5_1,5,1,We should abolish capital punishment,The death penalty harms the disenfranchised,1
+kp_5_2,5,2,We should abolish capital punishment,The death penalty helps the victim/their family,-1
+kp_5_3,5,3,We should abolish capital punishment,The death penalty irreversible,1
+kp_5_4,5,4,We should abolish capital punishment,The death penalty is a waste of resources,1
+kp_5_5,5,5,We should abolish capital punishment,The death penalty is acceptable in cases of severe crimes,-1
+kp_5_6,5,6,We should abolish capital punishment,The death penalty is ineffective in deterring crimes,1
+kp_5_7,5,7,We should abolish capital punishment,The death penalty is proportional,-1
+kp_5_8,5,8,We should abolish capital punishment,The death penalty prevents crimes,-1
+kp_5_9,5,9,We should abolish capital punishment,The death penalty saves costs to the state,-1
+kp_6_0,6,0,We should abolish intellectual property rights,Intellectual property prevents the continuous improvement of a service/product,1
+kp_6_1,6,1,We should abolish intellectual property rights,Intellectual property restricts access to important information/products,1
+kp_6_2,6,2,We should abolish intellectual property rights,Intellectual property rights are unfair,1
+kp_6_3,6,3,We should abolish intellectual property rights,Intellectual property rights harm creativity/innovation,1
+kp_6_4,6,4,We should abolish intellectual property rights,Intellectual property rights incentivize creativity/innovation,-1
+kp_6_5,6,5,We should abolish intellectual property rights,Intellectual property rights incentivize investment in developing new products,-1
+kp_6_6,6,6,We should abolish intellectual property rights,Intellectual property rights protect against stealing,-1
+kp_6_7,6,7,We should abolish intellectual property rights,Intellectual property rights waste money,1
+kp_6_8,6,8,We should abolish intellectual property rights,"People, or a business, own their innovations and should be able to be compensated for their endeavour",-1
+kp_6_9,6,9,We should abolish intellectual property rights,intellectual property rights are ineffective,1
+kp_7_0,7,0,We should abolish the right to keep and bear arms,Banning guns would save lives,1
+kp_7_1,7,1,We should abolish the right to keep and bear arms,Gun control is ineffective,-1
+kp_7_2,7,2,We should abolish the right to keep and bear arms,Gun ownership allows for mass-shootings/general gun violence,1
+kp_7_3,7,3,We should abolish the right to keep and bear arms,Gun ownership is a right,-1
+kp_7_4,7,4,We should abolish the right to keep and bear arms,Gun ownership is necessary for hunting/sports-shooting,-1
+kp_7_5,7,5,We should abolish the right to keep and bear arms,Gun ownership promotes self protection,-1
+kp_7_6,7,6,We should abolish the right to keep and bear arms,Guns can fall into the wrong hands,1
+kp_7_7,7,7,We should abolish the right to keep and bear arms,Guns lead to accidental deaths,1
+kp_8_0,8,0,We should adopt an austerity regime,Austerity cuts access to essential services,-1
+kp_8_1,8,1,We should adopt an austerity regime,Austerity extend recessions,-1
+kp_8_2,8,2,We should adopt an austerity regime,Austerity improves the economic measures,1
+kp_8_3,8,3,We should adopt an austerity regime,Austerity is important in the long term,1
+kp_8_4,8,4,We should adopt an austerity regime,Austerity is important to increase stability,1
+kp_8_5,8,5,We should adopt an austerity regime,Austerity is necessary to reduce deficits or pay debts,1
+kp_8_6,8,6,We should adopt an austerity regime,Austerity is unfair to the citizens,-1
+kp_8_7,8,7,We should adopt an austerity regime,Austerity regime is essential in economically troubled times,1
+kp_8_8,8,8,We should adopt an austerity regime,Austerity results in lower growth,-1
+kp_8_9,8,9,We should adopt an austerity regime,Austerity results in lower job creation,-1
+kp_9_0,9,0,We should adopt atheism,Atheism discriminates against religious people / violates freedom of religion,-1
+kp_9_1,9,1,We should adopt atheism,Atheism is beneficial to the person that adopts it,1
+kp_9_2,9,2,We should adopt atheism,Atheism lacks morality,-1
+kp_9_3,9,3,We should adopt atheism,Atheism should be adopted since we cannot prove that God exists,1
+kp_9_4,9,4,We should adopt atheism,People should choose for themselves whether Atheism should be adopted,-1
+kp_9_5,9,5,We should adopt atheism,Religions are immoral and people should not follow them,1
+kp_9_6,9,6,We should adopt atheism,Science can adequately explain the Universe,1
+kp_10_0,10,0,We should adopt libertarianism,Libertarianism harms economic growth,-1
+kp_10_1,10,1,We should adopt libertarianism,Libertarianism harms minorities/those who are worse off,-1
+kp_10_2,10,2,We should adopt libertarianism,Libertarianism increases economic growth,1
+kp_10_3,10,3,We should adopt libertarianism,Libertarianism increases freedom in the political system,1
+kp_10_4,10,4,We should adopt libertarianism,Libertarianism increases happiness/fulfilment,1
+kp_10_5,10,5,We should adopt libertarianism,Libertarianism increases individual freedom/liberties,1
+kp_10_6,10,6,We should adopt libertarianism,Libertarianism is unjust/non-equal,-1
+kp_10_7,10,7,We should adopt libertarianism,Libertarianism removes essential laws/infrastructure/government services,-1
+kp_10_8,10,8,We should adopt libertarianism,The government is essential to protect the rights of citizens,-1
+kp_11_0,11,0,We should ban human cloning,Cloning can be used for organ replication,-1
+kp_11_1,11,1,We should ban human cloning,Cloning can be used to create more advanced humans,-1
+kp_11_2,11,2,We should ban human cloning,Cloning helps those who can’t otherwise have a child,-1
+kp_11_3,11,3,We should ban human cloning,Cloning is not understood enough yet,1
+kp_11_4,11,4,We should ban human cloning,Cloning is unethical/anti-religious,1
+kp_11_5,11,5,We should ban human cloning,Cloning is unnatural,1
+kp_11_6,11,6,We should ban human cloning,Cloning is unsafe,1
+kp_11_7,11,7,We should ban human cloning,Cloning promotes health,-1
+kp_11_8,11,8,We should ban human cloning,Cloning promotes science/research,-1
+kp_12_0,12,0,We should ban private military companies,Hiring private military companies is financially beneficial,-1
+kp_12_1,12,1,We should ban private military companies,Private military companies are less ethical and violate rights or commit crimes,1
+kp_12_2,12,2,We should ban private military companies,Private military companies are not professional,1
+kp_12_3,12,3,We should ban private military companies,Private military companies are well-trained/better equipped,-1
+kp_12_4,12,4,We should ban private military companies,"Private military companies can supplement regular armies in specific tasks that armies cannot, or do not want, to do",-1
+kp_12_5,12,5,We should ban private military companies,Private military companies cannot be trusted to be loyal to the hiring country,1
+kp_12_6,12,6,We should ban private military companies,Private military companies increase safety,-1
+kp_12_7,12,7,We should ban private military companies,Private military companies main interest is profit,1
+kp_12_8,12,8,We should ban private military companies,"Private military companies solicit engaging, or prolonging, conflict",1
+kp_13_0,13,0,We should ban the use of child actors,Acting may be the child's dream,-1
+kp_13_1,13,1,We should ban the use of child actors,Being a performer harms the child's education,1
+kp_13_2,13,2,We should ban the use of child actors,Child performers achieve success/confidence,-1
+kp_13_3,13,3,We should ban the use of child actors,Child performers are at risk of exploitation,1
+kp_13_4,13,4,We should ban the use of child actors,Child performers are losing their childhood,1
+kp_13_5,13,5,We should ban the use of child actors,Child performers are necessary for roles,-1
+kp_13_6,13,6,We should ban the use of child actors,Child performers have a lot of pressure,1
+kp_13_7,13,7,We should ban the use of child actors,Child performers should not be banned as long as there is supervision/regulation,-1
+kp_13_8,13,8,We should ban the use of child actors,Child performers tend to develop problems later in life,1
+kp_13_9,13,9,We should ban the use of child actors,The parents should decide for their child,-1
+kp_14_0,14,0,We should close Guantanamo Bay detention camp,Closing the Guantanamo bay detention camp would harm national security,-1
+kp_14_1,14,1,We should close Guantanamo Bay detention camp,Detainees have the right to trial in US courts,1
+kp_14_2,14,2,We should close Guantanamo Bay detention camp,The Guantanamo bay detention camp harms the US image/reputation/institutions,1
+kp_14_3,14,3,We should close Guantanamo Bay detention camp,The Guantanamo bay detention camp is a symbol of discrimination/injustice,1
+kp_14_4,14,4,We should close Guantanamo Bay detention camp,The Guantanamo bay detention camp is better for prisoners than the alternatives,-1
+kp_14_5,14,5,We should close Guantanamo Bay detention camp,The Guantanamo bay detention camp is essential to gain intelligence,-1
+kp_14_6,14,6,We should close Guantanamo Bay detention camp,The Guantanamo bay detention camp is expensive,1
+kp_14_7,14,7,We should close Guantanamo Bay detention camp,The Guantanamo bay detention camp personnel commit crimes against the prisoners,1
+kp_14_8,14,8,We should close Guantanamo Bay detention camp,unjust treatment/tactics are used in the Guantanamo bay detention camp,1
+kp_15_0,15,0,We should end affirmative action,Affirmative action boosts diversity,-1
+kp_15_1,15,1,We should end affirmative action,Affirmative action diminishes the achievements of minorities,1
+kp_15_2,15,2,We should end affirmative action,Affirmative action is ineffective,1
+kp_15_3,15,3,We should end affirmative action,Affirmative action is necessary to compensate for the past,-1
+kp_15_4,15,4,We should end affirmative action,Affirmative action is not just,1
+kp_15_5,15,5,We should end affirmative action,Affirmative action perpetuates prejudice,1
+kp_15_6,15,6,We should end affirmative action,Affirmative action reduces discrimination,-1
+kp_15_7,15,7,We should end affirmative action,Affirmative action reduces quality,1
+kp_16_0,16,0,We should end mandatory retirement,A mandatory retirement age creates opportunities for other workers,-1
+kp_16_1,16,1,We should end mandatory retirement,A mandatory retirement age decreases institutional knowledge,1
+kp_16_2,16,2,We should end mandatory retirement,A mandatory retirement age harms the economy,1
+kp_16_3,16,3,We should end mandatory retirement,A mandatory retirement is not fair/discriminatory,1
+kp_16_4,16,4,We should end mandatory retirement,A mandatory retirement reduces the quality of life for those forced to retire,1
+kp_16_5,16,5,We should end mandatory retirement,We should let everyone retire when they are ready,1
+kp_16_6,16,6,We should end mandatory retirement,mandatory retirement age benefits those that are about to be retired,-1
+kp_17_0,17,0,We should fight for the abolition of nuclear weapons,Nuclear weapons can fall into the wrong hands,1
+kp_17_1,17,1,We should fight for the abolition of nuclear weapons,Nuclear weapons is essential for protection and deterrence,-1
+kp_17_2,17,2,We should fight for the abolition of nuclear weapons,Nuclear weapons provoke or escalate a disastrous military action,1
+kp_18_0,18,0,We should fight urbanization,Cities offer more opportunities,-1
+kp_18_1,18,1,We should fight urbanization,Restrictions on migration would benefit people in the rural areas economically/socially,1
+kp_18_2,18,2,We should fight urbanization,Urbanization benefits the economy,-1
+kp_18_3,18,3,We should fight urbanization,Urbanization benefits the environment,-1
+kp_18_4,18,4,We should fight urbanization,Urbanization causes crime,1
+kp_18_5,18,5,We should fight urbanization,Urbanization harms the environment,1
+kp_18_6,18,6,We should fight urbanization,Urbanization is causing a strain on the cities' resources,1
+kp_19_0,19,0,We should introduce compulsory voting,Abstaining from a vote is also reflecting your preferences,-1
+kp_19_1,19,1,We should introduce compulsory voting,Citizens have a right not to vote,-1
+kp_19_2,19,2,We should introduce compulsory voting,Compulsory voting can cause people to vote in an uninformed/random manner,-1
+kp_19_3,19,3,We should introduce compulsory voting,Compulsory voting increases representation,1
+kp_19_4,19,4,We should introduce compulsory voting,Compulsory voting will cause more people to become interested in politics,1
+kp_19_5,19,5,We should introduce compulsory voting,Not everyone has the ability to go to vote,-1
+kp_19_6,19,6,We should introduce compulsory voting,People have an obligation to vote,1
+kp_20_0,20,0,We should legalize cannabis,Alcohol and tobacco are more harmful drugs yet remain legal,1
+kp_20_1,20,1,We should legalize cannabis,Cannabis harms the body,-1
+kp_20_2,20,2,We should legalize cannabis,Cannabis increases lack-of-judgement/accidents,-1
+kp_20_3,20,3,We should legalize cannabis,Cannabis is a gateway-drug/addictive,-1
+kp_20_4,20,4,We should legalize cannabis,Cannabis is financially beneficial,1
+kp_20_5,20,5,We should legalize cannabis,Cannabis is safe/healthy/pain-relief,1
+kp_20_6,20,6,We should legalize cannabis,If cannabis was legalized it could be regulated,1
+kp_20_7,20,7,We should legalize cannabis,Legal cannabis can be getting to the hand of underage teenagers/children,-1
+kp_20_8,20,8,We should legalize cannabis,Legal cannabis will boost the black-market/criminal activity,-1
+kp_20_9,20,9,We should legalize cannabis,Legalizing cannabis will reduce black-market/criminal activity,1
+kp_20_10,20,10,We should legalize cannabis,People should be allowed to do whatever they want to their own bodies,1
+kp_21_0,21,0,We should legalize prostitution,Legalization will lead to more sexually transmitted diseases,-1
+kp_21_1,21,1,We should legalize prostitution,Legalizing sex work boosts the economy,1
+kp_21_2,21,2,We should legalize prostitution,"Legalizing sex work increases sex workers' benefits (e.g. health care, safe sex, unionization, etc.)",1
+kp_21_3,21,3,We should legalize prostitution,Legalizing sex work will allow to regulate those in the profession ,1
+kp_21_4,21,4,We should legalize prostitution,Legalizing sex work will increase immoral behaviour like pimping/organized crime/trafficking,-1
+kp_21_5,21,5,We should legalize prostitution,Legalizing sex work will increase violence against women,-1
+kp_21_6,21,6,We should legalize prostitution,Legalizing sex work will make the profession safer for women,1
+kp_21_7,21,7,We should legalize prostitution,Selling one's body is immoral,-1
+kp_21_8,21,8,We should legalize prostitution,Sex work is a valid choice over your body,1
+kp_22_0,22,0,We should legalize sex selection,It is unethical/unhealthy for parents to intervene,-1
+kp_22_1,22,1,We should legalize sex selection,It is within the freedoms of the parents to select the sex of the child,1
+kp_22_2,22,2,We should legalize sex selection,Sex selection allows for better family planning,1
+kp_22_3,22,3,We should legalize sex selection,Sex selection can lead to gender imbalance,-1
+kp_22_4,22,4,We should legalize sex selection,Sex selection is against tradition,-1
+kp_22_5,22,5,We should legalize sex selection,Sex selection is expensive,-1
+kp_22_6,22,6,We should legalize sex selection,Sex selection makes the family more happy/complete,1
+kp_22_7,22,7,We should legalize sex selection,Sex selection prevents diseases in the child,1
+kp_22_8,22,8,We should legalize sex selection,Sex selection reaffirms gender stereotypes/biases,-1
+kp_22_9,22,9,We should legalize sex selection,Sex selection will create abortions/infanticide,-1
+kp_22_10,22,10,We should legalize sex selection,Sex selection will prevent abortions/infanticide,1
+kp_23_0,23,0,We should prohibit flag burning,Flags are important symbols that should be respected,1
+kp_23_1,23,1,We should prohibit flag burning,flag burning is an effective tool of expression/protest/critique,-1
+kp_23_2,23,2,We should prohibit flag burning,flag burning is an inflammatory act,1
+kp_23_3,23,3,We should prohibit flag burning,flag burning is justified due to freedom of expression,-1
+kp_24_0,24,0,We should prohibit women in combat,Men are better suited to combat roles than women,1
+kp_24_1,24,1,We should prohibit women in combat,There should be equality between men and women.,-1
+kp_24_2,24,2,We should prohibit women in combat,Women are an asset in combat,-1
+kp_24_3,24,3,We should prohibit women in combat,Women can create unique skills/strategies,-1
+kp_24_4,24,4,We should prohibit women in combat,Women can overcome differences and be just as capable in combat,-1
+kp_24_5,24,5,We should prohibit women in combat,Women cannot overcome physical/emotional/mental barriers,1
+kp_24_6,24,6,We should prohibit women in combat,Women in combat can be a distraction or harm the function of the military,1
+kp_24_7,24,7,We should prohibit women in combat,Women should be able to serve in combat if they choose to,-1
+kp_24_8,24,8,We should prohibit women in combat,Women should be accepted as long as they pass the tests,-1
+kp_24_9,24,9,We should prohibit women in combat,Women should serve in safer roles,1
+kp_24_10,24,10,We should prohibit women in combat,Women soldier capture is a big concern,1
+kp_25_0,25,0,We should subsidize journalism,A subsidy is important to make journalism viable,1
+kp_25_1,25,1,We should subsidize journalism,Government intervention has the risk of inserting bias/harming objectivity,-1
+kp_25_2,25,2,We should subsidize journalism,It is preferable to spend the money elsewhere,-1
+kp_25_3,25,3,We should subsidize journalism,Journalism is important to information-spreading/accountability,1
+kp_25_4,25,4,We should subsidize journalism,Journalism is like every other business and if it is not sustainable it should fail,-1
+kp_25_5,25,5,We should subsidize journalism,Subsidies will increase the quality of journalism,1
+kp_25_6,25,6,We should subsidize journalism,Subsidy increases objectivity in reporting,1
+kp_26_0,26,0,We should subsidize space exploration,Space exploration can be carried by the private sector,-1
+kp_26_1,26,1,We should subsidize space exploration,Space exploration can help in colonizing the resources/lands of other planets,1
+kp_26_2,26,2,We should subsidize space exploration,Space exploration improves science/technology,1
+kp_26_3,26,3,We should subsidize space exploration,Space exploration is expensive,-1
+kp_26_4,26,4,We should subsidize space exploration,Space exploration is financially beneficial,1
+kp_26_5,26,5,We should subsidize space exploration,Space exploration is ineffective,-1
+kp_26_6,26,6,We should subsidize space exploration,Space exploration is necessary for the future survival of humanity,1
+kp_26_7,26,7,We should subsidize space exploration,Space exploration unravels information about the universe,1
+kp_26_8,26,8,We should subsidize space exploration,There are issues more important to fund than space exploration,-1
+kp_27_0,27,0,We should subsidize vocational education,subsidizing vocational education diverts money from more worthy causes,-1
+kp_27_1,27,1,We should subsidize vocational education,subsidizing vocational education is expensive,-1
+kp_27_2,27,2,We should subsidize vocational education,subsidizing vocational education leads to an influx in those professions,-1
+kp_27_3,27,3,We should subsidize vocational education,subsidizing vocational education promotes those with fewer resources,1
+kp_27_4,27,4,We should subsidize vocational education,vocational education better fits many students,1
+kp_27_5,27,5,We should subsidize vocational education,vocational education is a good career choice,1
+kp_27_6,27,6,We should subsidize vocational education,vocational education is beneficial for the entire market/society,1
+kp_27_7,27,7,We should subsidize vocational education,vocational education is not a good career choice,-1

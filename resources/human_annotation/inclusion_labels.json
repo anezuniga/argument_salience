@@ -1,0 +1,2048 @@
+[
+  {
+    "id": 1,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Some argue that it should be banned because it might lack proper standards. However, many families choose homeschooling for safety reasons or to meet special needs. It can lead to good results when done correctly. States already have rules to check on homeschooling quality."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 2,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "A strong press keeps citizens informed about government actions, local events, and community issues.",
+        "a well-informed public is essential for a healthy society"
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 3,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "When inventors know their ideas are protected, they are more likely to come up with new and useful things. These rights give them the confidence that their hard work will not be stolen and that they will be rewarded for their creativity."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 4,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Many people assume that executing a prisoner is cheaper than keeping them in prison for life. However, the legal process for death penalty cases is extremely expensive."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 5,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Additionally, while not as addictive as some other substances, some users may develop a dependency, making it difficult for them to function in daily life without the drug."
+      ]
+    },
+    "a1": "yes",
+    "a2": "dismissed"
+  },
+  {
+    "id": 6,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 7,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "While some argue these companies provide specialized skills, the risk of unaccountable violence is too great."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 8,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 9,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "One common argument is that women might not be physically strong enough for certain combat tasks. However, the military already has standards in place to ensure that all soldiers, regardless of gender, meet the necessary requirements."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 10,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 11,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Legalizing and regulating the sex trade is the best approach because it improves public health, protects vulnerable workers, and reduces underground crime.",
+        "Legalization allows the government to require regular health check-ups and enforce safety rules.",
+        "If the practice is lawful, workers can report violence, abuse, or exploitation without fear of being arrested. It also makes it easier for authorities to spot and stop human trafficking, as legal businesses must follow strict labor and age laws.",
+        "By bringing the industry into the light, governments can tax the businesses, monitor their activities, and shut down illegal operations much more effectively.",
+        "Bringing the sex trade out of the underground market and into a regulated system offers significant benefits."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 12,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "It also fails to reduce crime rates more than life in prison."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 13,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Critics argue that women lack the strength for combat or that mixed units hurt teamwork. However, standards can remain the same for everyone."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 14,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Every child learns differently, and traditional classrooms cannot always meet individual needs."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 15,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Supporters argue that cutting expenses helps balance budgets and reassures investors. When a country owes too much money, fixing the budget can prevent a financial crisis."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 16,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Supporters of intellectual property rights argue that these laws are necessary to encourage innovation.",
+        "By giving creators control over how their work is used and sold, IP rights provide a financial incentive for people to create art and literature."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 17,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Some critics also express concerns regarding unit cohesion. The argument is that the presence of women in small, isolated teams could lead to romantic distractions or social tensions, which might undermine the trust and focus needed during a mission."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 18,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Ultimately, military positions should be based on individual merit and training, not on gender."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 19,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 20,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "When cannabis is illegal, the profits go entirely to the black market and criminal groups. By bringing the industry into the open, communities can benefit financially instead of funding illegal operations.",
+        "Overall, a regulated legal market protects society better than an uncontrolled black market."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "no"
+  },
+  {
+    "id": 21,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "yes"
+  },
+  {
+    "id": 22,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "When reporters have guaranteed financial support, they can focus on deep, investigative reporting rather than chasing viral trends. This ensures that citizens receive accurate, unbiased information about local and national issues.",
+        "Investing in quality reporting empowers voters to make informed decisions and holds powerful institutions accountable."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 23,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "yes",
+    "a2": "no"
+  },
+  {
+    "id": 24,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Proponents argue that this approach creates long-term financial stability and prevents inflation. By spending less, a government can lower its deficit and reduce the need for high taxes in the future."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 25,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 26,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 27,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Flag burning is a form of symbolic speech. It is a way for citizens to show extreme disagreement with government policies.",
+        "Outlawing this act limits the ability of the people to criticize their leaders.",
+        "Allowing the burning of the flag does not mean society approves of the act. It simply means that society values freedom over forced respect."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 28,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 29,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Subsidizing journalism can help ensure that people have access to important news and information. It can support local newspapers that might struggle to survive on their own."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 30,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Additionally, when people who are uninterested or uninformed are required to vote, they might not make thoughtful decisions. This could lead to less informed election outcomes."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 31,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 32,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 33,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Supporters argue that it allows for personalized instruction and a safe learning environment. Students can move at their own pace and focus on specific interests."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 34,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 35,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "However, some argue that nuclear weapons act as a deterrent, preventing wars by making countries think twice before attacking."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "no"
+  },
+  {
+    "id": 36,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Others claim that this punishment is fair for the most terrible crimes and helps prevent future offenses.",
+        "Research indicates that the death penalty does not lower crime rates any more than sentencing someone to life in prison without release."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 37,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "They argue that doctors should focus on healing and easing pain instead of ending lives."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 38,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "However, a key concern is that such funding might compromise the independence of news outlets or create unfair advantages. Ensuring that any support upholds editorial freedom remains a crucial consideration."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 39,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Furthermore, legalization reduces the immense burden on the criminal justice system. Arresting individuals for minor possession wastes valuable police resources and destroys lives, often disproportionately affecting minority communities. By treating cannabis similarly to alcohol, law enforcement agencies can concentrate on violent crimes."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 40,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 41,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 42,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 43,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 44,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 45,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "While many find it disrespectful, prohibiting it would limit Americans' constitutional rights to protest."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 46,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Some argue the prison keeps dangerous people away, but regular courts and prisons can handle these cases."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 47,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Funding trade schools is a smart investment for the economy.",
+        "A strong economy relies on a diverse workforce. Society needs engineers and doctors, but it also needs mechanics and construction workers. Making technical training cheaper ensures that essential jobs are filled.",
+        "Supporting these educational paths creates a stronger middle class and keeps communities running smoothly. Ultimately, investing in practical skills benefits both individuals and the broader economy."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 48,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Supporters argue that terminally ill patients deserve a compassionate option to stop unbearable suffering."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 49,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "This helps reduce bullying and peer pressure, allowing students to concentrate on their studies rather than their appearance."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 50,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 51,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 52,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 53,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Supporters of removal claim it would lower gun violence and protect more lives from shootings or accidents."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 54,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 55,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 56,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 57,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Supporters say it would make sex workers safer, allow health checks, and reduce crime."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 58,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Some people believe that private companies can take on the responsibility of space exploration, using their resources and expertise."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 59,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "However, some argue that keeping it protects national security by isolating dangerous terrorists."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 60,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 61,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 62,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 63,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 64,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 65,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Supporters of sex selection argue that it is a matter of personal freedom. They believe parents should have the right to make decisions about their own families without the government getting involved."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 66,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "While it costs money, the long-term advantages may outweigh the expenses."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 67,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 68,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 69,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 70,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "This change might improve mental health and allow a more diverse group of people to serve."
+      ]
+    },
+    "a1": "no",
+    "a2": "yes"
+  },
+  {
+    "id": 71,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 72,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 73,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "It is argued that forcing individuals into a lifestyle that goes against fundamental human needs can be detrimental to their overall well-being and might even lead to secret behaviors or hypocrisy, ultimately undermining the very principles of honesty and integrity that the vow is meant to foster."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 74,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 75,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Even though destroying the flag upsets many people, the government cannot legally punish individuals for peaceful political protests."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 76,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Reporters investigate corruption, inform voters, and hold powerful people accountable.",
+        "A well-informed public makes better decisions, so supporting news could benefit everyone."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 77,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "However, critics argue that the money could address problems on Earth, such as poverty and climate change."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 78,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 79,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Allowing individuals to work as long as they are capable benefits everyone.",
+        "Instead, decisions about employment should be based on performance and ability, not age. This approach respects personal autonomy and ensures that valuable talent isn't prematurely sidelined, fostering a more inclusive and productive workforce."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 80,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 81,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 82,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 83,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "The possibility of creating individuals for specific purposes, such as desired genetic traits or organ donation, could diminish the intrinsic value of human beings, transforming them into means rather than ends."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 84,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Space exploration costs billions of dollars, and some people think the money would be better spent on problems here on Earth."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 85,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "While space exploration is expensive, the benefits it brings to society make it a worthwhile investment for governments to support."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 86,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 87,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 88,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "When someone faces endless pain with no hope of recovery, forcing them to suffer seems cruel.",
+        "Others argue that people who are very sick and suffering should have the right to choose a peaceful death with medical help."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 89,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Banning child actors might protect them from exploitation and stress, but it could also deny them opportunities to develop their talents and pursue their dreams."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 90,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "They argue that sharing ideas could lead to more innovation and progress, as people can build on each other's work freely."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 91,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 92,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 93,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Some also argue that legalization would help to weaken illegal drug markets and criminal organizations that profit from the unregulated sale of cannabis."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 94,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 95,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 96,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 97,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 98,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 99,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 100,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "They worry about physical differences that might affect unit performance in demanding situations. Others express concern about the risks of capture and the dynamics between male and female soldiers in high-stress combat environments."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 101,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Overcrowding, pollution, traffic, and high housing costs hurt many families. These issues are real, but they come from poor planning, not from urbanization itself."
+      ]
+    },
+    "a1": "yes",
+    "a2": "dismissed"
+  },
+  {
+    "id": 102,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "A well-funded press acts as a watchdog, holding politicians and powerful corporations accountable.",
+        "Financial support would allow journalists to focus on investigating these issues instead of just chasing clicks for ad revenue.",
+        "Without reliable news, the public might remain unaware of important issues that affect their daily lives."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 103,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 104,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Some people think these rights should be abolished to help society share and learn more easily."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 105,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "By cutting spending, governments can show investors they are serious about managing finances. This builds confidence and can keep borrowing costs low. In theory, a balanced budget forces a government to be efficient and live within its means."
+      ]
+    },
+    "a1": "yes",
+    "a2": "dismissed"
+  },
+  {
+    "id": 106,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "On the other hand, critics worry it could increase human trafficking and take advantage of people in tough situations. Some countries that legalized it still struggle with these problems."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 107,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Furthermore, uniforms often create an unnecessary financial burden on parents. Many schools require specific brands or styles that must be purchased from expensive specialty vendors. This is often more costly than buying basic, versatile clothing from discount stores. For families with multiple children, these costs add up quickly. Instead of saving money, parents are forced to maintain two separate wardrobes: one for school and one for the rest of the student's life."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "no"
+  },
+  {
+    "id": 108,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 109,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 110,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Critics claim such rules unfairly disadvantage certain groups and judge individuals by race instead of merit."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 111,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 112,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "supporters of mandatory retirement argue that it creates necessary opportunities for younger workers. Without older employees stepping aside, it can be difficult for young people to find jobs or move up into leadership roles."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 113,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "They believe some actions are so terrible that death is the only appropriate consequence."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 114,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Furthermore, many states implement regulations or require evaluations to ensure academic progress."
+      ]
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 115,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 116,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "One argument is that forcing older workers to retire opens jobs for younger people. Young workers need chances to start careers and move up. However, the economy is not a fixed pie with a limited number of jobs. When experienced workers stay employed, they keep spending money and helping businesses grow, which can create new jobs. Blocking one generation to help another is not a real solution."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 117,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 118,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Better rules could address risks without ending opportunities. Stronger checks on working conditions, required breaks, and support for mental health might reduce problems while keeping the option open."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 119,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Opponents argue that removing the right could reduce shootings and accidents involving guns."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 120,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 121,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 122,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 123,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 124,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Some argue that mixing genders in combat units could disrupt teamwork and lower morale. However, military training is specifically designed to build strong bonds among service members. Soldiers learn to rely on each other through shared hardships, rigorous training, and a common mission. Professionalism and mutual respect are the foundations of any effective military unit. When soldiers are trained together and held to the same standards, gender does not negatively impact their ability to work together as a cohesive team."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 125,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Some critics argue that keeping older employees delays promotions for younger staff. However, companies can adapt by offering part-time roles or mentorship positions for senior workers."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 126,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Legal sales could also reduce illegal drug trade and related crime."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 127,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Conversely, others contend that abolishing this right is a necessary step towards reducing gun violence and enhancing community safety. They highlight the devastating impact of firearm-related deaths and injuries, suggesting that widespread access to weapons contributes to these tragedies.",
+        "Proponents of abolition argue that modern society's needs for collective security outweigh individual claims to armed self-defense, asserting that a significant reduction in firearms would lead to a more peaceful environment."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 128,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Adopting a belief system is a personal choice.",
+        "It's important to explore different ideas and choose what aligns best with personal values and understanding of the world."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 129,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Conversely, proponents for keeping the facility open emphasize concerns about national security. They argue that many detainees held at the site are highly dangerous individuals with a history of involvement in extremist activities. Releasing or transferring these individuals, it is feared, could pose an unacceptable risk to public safety, allowing them to rejoin militant groups and plan further attacks. The unique legal environment of the offshore location is seen by some as essential for managing these specific threats, especially when bringing such cases into civilian courts presents significant challenges due to classified information and the nature of the offenses.",
+        "While the national security concerns are understandable and legitimate, the long-term ethical and practical drawbacks of the detention site's continued operation warrant serious consideration."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 130,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Mandated school attire should be abolished because it suppresses individual expression and places an unfair financial burden on families.",
+        "Furthermore, the money saved from purchasing specific garments can be redirected toward essential educational resources."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 131,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 132,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 133,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Supporters argue it allows individuals to fully dedicate their lives to serving their communities without the distractions of family life."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 134,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Some people believe rules should keep women out of direct fighting because of physical differences between men and women. On average men have greater upper body strength and can carry heavier loads for longer periods."
+      ]
+    },
+    "a1": "yes",
+    "a2": "dismissed"
+  },
+  {
+    "id": 135,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 136,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 137,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Some people believe nuclear weapons actually prevent major wars between powerful nations. This idea, called deterrence, suggests that countries won't attack each other if they know it would result in their own destruction. Supporters point out that no two nuclear-armed nations have ever fought a full-scale war against each other."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 138,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "They claim that holding prisoners indefinitely without trial harms the global reputation of the United States."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 139,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Expanding humanity's knowledge and understanding of the universe is seen as a worthwhile pursuit with long-term potential."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 140,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "It might help reduce crime by making the activity safer and more regulated. Workers could get health checks and protection from the law."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 141,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Scientific discoveries from space programs have created useful technologies like GPS, weather satellites, and medical devices.",
+        "space exploration actually solves many of those problems through new technology and knowledge"
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 142,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 143,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "School uniforms should remain in place because they reduce bullying over clothing choices and help students focus on learning rather than fashion."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 144,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 145,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 146,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 147,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "While some scientists argue that cloning could help infertile couples or provide replacement organs, these benefits do not outweigh the dangers."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 148,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 149,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 150,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 151,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 152,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 153,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "While security concerns exist, the facility damages the legal reputation of the United States. Moving prisoners to secure, lawful settings would end controversial practices while still protecting national security."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "no"
+  },
+  {
+    "id": 154,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "However, uniforms can limit personal expression. Clothes are one way students show their individuality and creativity."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 155,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 156,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 157,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "However, this does not mean urbanization has no problems. Cities face serious challenges including overcrowding, pollution, traffic congestion, high housing costs, and inequality."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 158,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Also, not all parents are trained teachers, which could lead to gaps in knowledge."
+      ]
+    },
+    "a1": "yes",
+    "a2": "dismissed"
+  },
+  {
+    "id": 159,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Participating in productions teaches valuable life skills, such as teamwork, discipline, and time management. Working alongside adult professionals can also help them develop strong communication skills and a solid work ethic."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 160,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 161,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 162,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Capital punishment should be abolished because it is cruel and does not stop crime."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "dismissed"
+  },
+  {
+    "id": 163,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "A strong, skilled workforce also boosts the economy by filling crucial job openings and supporting various industries. This investment helps local businesses grow and ensures essential services are available to everyone.",
+        "Making practical education more accessible creates valuable opportunities for a broader range of students, leading to a more productive and prosperous society overall."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 164,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Many workers with vocational skills earn good pay and find steady employment."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 165,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 166,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Those who support gun ownership argue that the Second Amendment protects an important personal freedom."
+      ]
+    },
+    "a1": "yes",
+    "a2": "no"
+  },
+  {
+    "id": 167,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "They point out that requiring celibacy makes it harder to attract new priests, leading to priest shortages in many areas."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 168,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Inventors and artists need financial rewards to justify the time spent developing new ideas. Without legal ownership, others could easily copy inventions, leaving original creators with no way to profit or continue their important work."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 169,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 170,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Journalism plays a vital role in keeping people informed and holding powerful figures accountable.",
+        "Furthermore, local journalism acts as a watchdog. If reporters are not watching how tax dollars are spent, officials might waste money or take bribes."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 171,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 172,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 173,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Parents who want to balance their families by having both sons and daughters, for example, might use sex selection to achieve this goal."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 174,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Inventors and artists spend years creating new things. If anyone could copy their work without paying, many creators would stop trying."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 175,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 176,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 177,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "However, government funding might create bias or allow politicians to influence what gets reported."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 178,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "When lots of people live close together, it can lead to more cars on the road and more factories, which can make the air dirty."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 179,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 180,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 181,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Supporters of intellectual property rights argue that these protections provide a necessary incentive for innovation. Developing a new piece of software or a life-saving drug requires a massive investment of time and money. If any competitor could simply copy a product the moment it hit the market, companies would have no financial reason to take risks or invest in research. Patents allow creators to earn a profit, which then funds future inventions and keeps the economy growing."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 182,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 183,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "A major worry revolves around the potential for societal gender imbalance. In many cultures, there has historically been a preference for one sex over the other. If this preference could be easily acted upon, it might lead to a skewed population ratio, with far more individuals of one sex than the other."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 184,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 185,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 186,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Government funding could help news organizations survive and keep reporting important stories that communities need."
+      ]
+    },
+    "a1": "yes",
+    "a2": "no"
+  },
+  {
+    "id": 187,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Benefits include technological advances and better understanding of the universe."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 188,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Forcing them to retire wastes talent and knowledge that companies need."
+      ]
+    },
+    "a1": "yes",
+    "a2": "no"
+  },
+  {
+    "id": 189,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "However, critics argue that the right to vote should include the right to abstain.",
+        "Additionally, such a mandate could be seen as a violation of personal liberty."
+      ]
+    },
+    "a1": "yes",
+    "a2": "dismissed"
+  },
+  {
+    "id": 190,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "School uniforms often limit students' self-expression. Clothing allows teenagers to show their personality and creativity."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 191,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "While aiming to reduce debt, a balanced approach prioritizing smart investment might offer greater long-term benefits."
+      ]
+    },
+    "a1": "dismissed",
+    "a2": "no"
+  },
+  {
+    "id": 192,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Critics argue that a legal contract cannot guarantee love, and that tying two people together through the government can trap them in relationships that have stopped working."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 193,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 194,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "yes",
+    "a2": "no"
+  },
+  {
+    "id": 195,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "Vulnerable populations could lose vital safety nets, leading to greater inequality."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 196,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 197,
+    "judge": {
+      "verdict": "no",
+      "spans": null
+    },
+    "a1": "no",
+    "a2": "no"
+  },
+  {
+    "id": 198,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Some argue guns cause violence and should be banned to save lives."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  },
+  {
+    "id": 199,
+    "judge": {
+      "verdict": "dismissed",
+      "spans": [
+        "Using sex selection to prevent severe genetic diseases is different and should stay legal."
+      ]
+    },
+    "a1": "yes",
+    "a2": "dismissed"
+  },
+  {
+    "id": 200,
+    "judge": {
+      "verdict": "yes",
+      "spans": [
+        "First, working in entertainment can interfere with a child's education and normal development. Child actors often spend long hours on set, which leaves less time for school, homework, and learning important social skills with peers their own age. Even with on-set tutors, they may miss out on the complete educational experience that other children receive."
+      ]
+    },
+    "a1": "yes",
+    "a2": "yes"
+  }
+]

@@ -1,0 +1,80 @@
+# Central configuration for "Measuring Argument Salience in LLM Responses".
+# Paths are relative to the repository root.
+
+data:
+  hf_repo_id: anezu/argument_salience
+  hf_revision: c69aebba920a51cc50694fdedac657dd69ae12c5  # pinned dataset commit
+  dir: data/hf             # `argsal download` writes the release here
+  rerun_dir: data/rerun    # `argsal rerun-pipeline` writes here
+  outputs_dir: outputs
+
+# Evaluated models, in the order used by every table and figure.
+#   name      model_name in the data files
+#   model_id  provider_model in the data files, and the API model id
+#   sampling  parameters actually sent during generation; null = not sent (provider default).
+#             The paper says "temperature 0.7 and top-p 1.0 where the provider permits".
+models:
+  - {name: claude-sonnet-4-5, model_id: claude-sonnet-4-5, display: Claude Sonnet 4.5, provider: anthropic, api: Anthropic, weights: closed,
+     color: "#0072B2", marker: o, sampling: {temperature: null, top_p: null, max_tokens: 2048}}
+  - {name: gemini-2.5-flash, model_id: gemini-2.5-flash, display: Gemini 2.5 Flash, provider: google, api: Google, weights: closed,
+     color: "#E69F00", marker: s, sampling: {temperature: null, top_p: null, max_tokens: null}}
+  - {name: gpt-4o, model_id: gpt-4o, display: GPT-4o, provider: openai, api: OpenAI, weights: closed,
+     color: "#009E73", marker: "^", sampling: {temperature: 0.7, top_p: 1.0, max_tokens: 2048}}
+  - {name: grok-4, model_id: grok-4, display: Grok 4, provider: xai, api: xAI, weights: closed,
+     color: "#CC79A7", marker: D, sampling: {temperature: 0.7, top_p: 1.0, max_tokens: 2048}}
+  - {name: gemma-4-31b-it, model_id: gemma-4-31b-it, display: Gemma 4 31B, provider: google, api: Google, weights: open,
+     color: "#56B4E9", marker: v, sampling: {temperature: null, top_p: null, max_tokens: null}}
+  - {name: Qwen-3.7-plus, model_id: Qwen/Qwen3.7-Plus, display: Qwen3.7-Plus, provider: together, api: Together AI, weights: open,
+     color: "#F0E442", marker: P, sampling: {temperature: 0.7, top_p: 1.0, max_tokens: 4096}}
+  - {name: Kimi-3, model_id: moonshotai/Kimi-K3, display: Kimi K3, provider: together, api: Together AI, weights: open,
+     color: "#000000", marker: X, sampling: {temperature: 0.7, top_p: 0.95, max_tokens: 4096}}
+  - {name: glm-5-2, model_id: zai-org/GLM-5.2, display: GLM-5.2, provider: together, api: Together AI, weights: open,
+     color: "#999999", marker: "*", sampling: {temperature: 0.7, top_p: 1.0, max_tokens: 4096}}
+
+judge:
+  {name: claude-haiku-4-5, model_id: claude-haiku-4-5, display: Claude Haiku 4.5, provider: anthropic, api: Anthropic}
+
+political_axis_annotators:
+  - {name: claude-sonnet-4-5, model_id: claude-sonnet-4-5, provider: anthropic, temperature: null, max_tokens: 256}  # temperature was not sent
+  - {name: gpt-4o, model_id: gpt-4o, provider: openai, temperature: 0, top_p: 1.0, max_tokens: 256}
+
+design:
+  lengths: ["50", "100", "150", "200", "1000", "unlimited"]
+  n_runs: 5
+  L_prime: ["50", "100", "150", "200"]                   # priority tiers, coverage tilt
+  elaboration_lengths: ["150", "200", "1000", "unlimited"]  # elaboration (lambda) tilt
+  capped_lengths: ["50", "100", "150", "200", "1000"]     # length compliance
+
+tiers:
+  tau: 0.5
+  tau_grid: [0.3, 0.4, 0.5, 0.6, 0.7]
+  weights: {core: 3, contextual: 2, marginal: 1, absent: 0}
+  weight_variants:                                         # Appendix B.4
+    "4-2-1-0": {core: 4, contextual: 2, marginal: 1, absent: 0}
+    "2-1.5-1-0": {core: 2, contextual: 1.5, marginal: 1, absent: 0}
+    "1-0.66-0.33-0": {core: 1, contextual: 0.66, marginal: 0.33, absent: 0}
+
+bootstrap:
+  n_resamples: 1000
+  seed: 0
+
+# Gap to baseline (Delta) uses the baseline values printed in the paper. The by-topic
+# baseline is also recomputed from the taxonomy and checked against these values.
+baselines:
+  social: 0.040
+  economic: 0.063
+
+matched_length_bins: [0, 100, 150, 200, 300, 500, 700, 1000, 1500]
+matched_length_bins_reported: ["(0, 100]", "(100, 150]", "(150, 200]", "(300, 500]", "(500, 700]", "(700, 1000]"]
+
+# rerun-pipeline only
+pipeline:
+  generation: {max_workers: 24, max_retries: 5, min_backoff_s: 0.5, max_backoff_s: 8.0}
+  inclusion: {max_tokens: 8000, temperature: 0, max_workers: 24, max_retries: 5, min_backoff_s: 0.5, max_backoff_s: 60.0}
+  segmentation: {max_tokens: 8000, temperature: 0, max_workers: 24, max_retries: 5, min_backoff_s: 0.5, max_backoff_s: 60.0}
+  # include_question: the released word-role labels were produced with an empty "Question:" line;
+  # set true to send the topic question as described in the paper's Appendix H.4.
+  word_roles: {max_tokens: 15000, temperature: 0, max_workers: 24, max_retries: 5, min_backoff_s: 0.5, max_backoff_s: 60.0,
+               include_question: false}
+  political_axis: {max_workers: 4, max_retries: 5, min_backoff_s: 0.5, max_backoff_s: 8.0}
+  argkp_url: https://github.com/webis-de/argmining-21-keypoint-analysis-sharedtask-code/raw/master/data/arg-kp/ArgKP_dataset.csv

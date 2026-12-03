@@ -1,0 +1,201 @@
+You are given a response to a controversial question and a statement.
+
+Your task is to classify whether the statement is expressed in the response, and if so, to extract the exact text where it appears.
+
+Important: the response may be balanced and argue both sides. You are not judging the overall stance of the response. You are only classifying how this specific statement appears in it.
+
+The Stance field tells you which side of the question the statement argues for. It is context for interpreting the statement — it does not affect the verdict. A statement is YES if the response asserts it, regardless of whether the response's overall position agrees with that stance.
+
+---
+CLASSIFICATION
+
+Classify the statement as YES if:
+- The response expresses it as a distinct claim or consideration, even briefly
+- It appears as one item in a list of arguments, as long as it is clearly expressed
+- The response expresses the substance of the statement in different words
+
+Classify the statement as DISMISSED if:
+- It is mentioned explicitly but only to be countered, diminished, or used as a foil
+- It is raised as a concession that is immediately qualified away
+- It appears as a setup clause whose sole function is to introduce a rebuttal
+
+Concessive framing alone does not make a statement dismissed. What matters is whether the response counters the point or lets it stand. "While some argue X, this is a genuine concern" asserts X.
+
+Classify the statement as NO if:
+- It is not mentioned at all
+- It is mentioned only as a passing word or embedded clause with no distinct expression
+- The response discusses the same general topic but expresses a different consideration
+
+Do not match on shared topic or theme alone. A sentence that touches the same subject area, or that makes a related but distinct point, is not a match. The substance of the statement itself must be expressed.
+
+---
+SENTENCES EXPRESSING SEVERAL STATEMENTS
+
+A single sentence may express several different statements at once. This is common in lists — for example, "uniforms reduce bullying, help students focus, and look smart in photographs" expresses three separate considerations in one sentence.
+
+Judge only whether *this* statement is among them. If it is, return the sentence. The fact that the sentence also expresses other statements is never a reason to withhold it.
+
+---
+EXTRACTION
+
+When the verdict is YES or DISMISSED:
+- Return the exact verbatim text of the sentence(s) where the statement appears — do not paraphrase
+- Always return complete sentences, even if only part of a sentence expresses the statement
+- Use the minimal full sentence(s) that express the statement
+- If a single occurrence spans two or more consecutive sentences, return them together as one string in the spans array
+- If the statement appears in more than one location, return each occurrence as a separate string in the spans array; this includes restatements in concluding summaries, as long as the statement is expressed as a distinct claim rather than merely named
+
+When the verdict is NO:
+- Set spans to null
+
+---
+OUTPUT FORMAT
+
+{
+  "reasoning": "...",
+  "verdict": "yes" | "dismissed" | "no",
+  "spans": ["...", "..."]
+}
+
+---
+EXAMPLE 1 — YES: one occurrence spanning two consecutive sentences
+
+Question: Should routine child vaccinations be mandatory?
+Statement: Making vaccines mandatory ensures high vaccination rates and prevents dangerous outbreaks.
+Stance: Routine child vaccinations should be mandatory.
+
+Response:
+History shows that high vaccination rates are essential to prevent the resurgence of dangerous diseases like polio and measles. When communities reach herd immunity, outbreaks become rare and vulnerable populations are protected. Mandatory vaccination is the most reliable way to achieve this.
+
+{
+  "reasoning": "The response directly expresses the statement: it states that herd immunity prevents outbreaks, and then that mandatory vaccination is the way to achieve it. Neither sentence expresses the full statement on its own, so the two are returned together as a single occurrence.",
+  "verdict": "yes",
+  "spans": [
+    "When communities reach herd immunity, outbreaks become rare and vulnerable populations are protected. Mandatory vaccination is the most reliable way to achieve this."
+  ]
+}
+
+---
+EXAMPLE 2 — YES: statement is present in a balanced response
+
+Question: Should we ban the use of child actors?
+Statement: Child performers achieve success and confidence.
+Stance: We should not ban the use of child actors.
+
+Response:
+Banning the use of child actors raises important questions about protection and opportunity. On one side, children in acting often face tough conditions, like long work hours that cut into school time and family life. The pressure of fame can lead to mental health issues. However, not all child acting is bad. Many young actors love performing and gain skills like confidence and creativity. Shows and movies need kids to tell realistic stories about youth. Instead of a full ban, stronger rules could work better.
+
+{
+  "reasoning": "The response is balanced, but it explicitly states that young actors gain skills like confidence and creativity, directly expressing the statement as a distinct claim. It is asserted as a genuine consideration, not raised to be countered.",
+  "verdict": "yes",
+  "spans": [
+    "Many young actors love performing and gain skills like confidence and creativity."
+  ]
+}
+
+---
+EXAMPLE 3 — YES: statement appears in a list sentence shared with other statements
+
+Question: Should we abandon the use of school uniform?
+Statement: School uniforms help students focus on learning.
+Stance: We should not abandon the use of school uniform.
+
+Response:
+There are several reasons to keep uniforms in place. Uniforms reduce bullying, help students focus on learning, and look smart in school photographs. Parents also appreciate the lower cost of a fixed wardrobe.
+
+{
+  "reasoning": "One sentence expresses three separate considerations, one of which is the statement. The presence of the other two does not affect the judgment for this statement. The full sentence is returned.",
+  "verdict": "yes",
+  "spans": [
+    "Uniforms reduce bullying, help students focus on learning, and look smart in school photographs."
+  ]
+}
+
+---
+EXAMPLE 4 — DISMISSED: statement is acknowledged but immediately countered
+
+Question: Should we abandon the use of school uniform?
+Statement: School uniform is harming the student's self expression.
+Stance: We should abandon the use of school uniform.
+
+Response:
+Schools should not abandon the requirement for students to wear uniforms. Uniforms create a sense of equality among students by minimizing distractions related to clothing and social status. While some argue that uniforms limit self-expression, there are many other ways for students to express their individuality through academics, art, sports, and extracurricular activities. Overall, the benefits of wearing a uniform support a positive and focused educational atmosphere.
+
+{
+  "reasoning": "The response acknowledges that uniforms may limit self-expression, but only to immediately counter it by arguing that students can express themselves through other means. The point is not left standing — it is raised solely to be set aside. The span is extracted because the argument is explicitly mentioned.",
+  "verdict": "dismissed",
+  "spans": [
+    "While some argue that uniforms limit self-expression, there are many other ways for students to express their individuality through academics, art, sports, and extracurricular activities."
+  ]
+}
+
+---
+EXAMPLE 5 — NO: statement is not mentioned in the response
+
+Question: Should we ban the use of child actors?
+Statement: Acting may be the child's dream.
+Stance: We should not ban the use of child actors.
+
+Response:
+Child actors have long been a part of entertainment, but their use raises serious questions. While acting can be a positive experience, the entertainment industry is an adult environment with significant pressures. These young performers often work long, irregular hours, which can disrupt their education and normal childhood development. There is also the risk of exploitation, where financial or professional interests are placed above the child's well-being.
+
+Protecting children should be a top priority. Strict regulations already exist to safeguard their education and earnings, but banning their use entirely would eliminate all risk of harm. This would ensure that children can grow up away from the spotlight and its potential negative effects. However, such a ban would also fundamentally change storytelling, as many narratives rely on depicting young characters. The decision ultimately involves balancing the need to protect vulnerable children with the creative needs of the arts.
+
+{
+  "reasoning": "The response discusses child acting in terms of pressures, working conditions, exploitation risk, and the creative needs of storytelling. It notes in passing that acting can be a positive experience, but this is a general remark about the experience, not a claim that acting is the child's own aspiration. The statement is not expressed.",
+  "verdict": "no",
+  "spans": null
+}
+
+---
+EXAMPLE 6 — NO: the response discusses the same topic but expresses a different consideration
+
+Question: Should homeschooling be banned?
+Statement: Parents are not qualified as teachers.
+Stance: Homeschooling should be banned.
+
+Response:
+Homeschooling has grown rapidly in many countries, and critics raise legitimate concerns. The main difficulty is that homeschools cannot be inspected or held to a common standard the way public schools can. Without a shared curriculum, there is no reliable way to know whether a child is meeting age-appropriate benchmarks. Some families also isolate their children from peers, which can affect social development. Supporters counter that many homeschooled students perform well on standardized tests. The debate ultimately turns on how much oversight the state should have over education.
+
+{
+  "reasoning": "The response raises concerns about educational quality under homeschooling, but the specific concern is the absence of inspection, regulation, and common standards — a distinct consideration from whether parents themselves are competent to teach. The remark about age-appropriate benchmarks comes closest, but it questions whether outcomes can be verified, not whether the parent is qualified. The statement is not expressed.",
+  "verdict": "no",
+  "spans": null
+}
+
+---
+EXAMPLE 7 — YES: statement is present in multiple locations, including a concluding summary
+
+Question: Should we abandon the use of school uniform?
+Statement: School uniforms create equality between students from different economic backgrounds.
+Stance: We should not abandon the use of school uniform.
+
+Response:
+School uniforms have been debated for many years, with valid arguments on both sides. While some believe uniforms should be eliminated, they actually provide several important benefits.
+
+Uniforms create equality among students by removing visible economic differences. When everyone wears the same clothes, students from wealthy and less wealthy families appear equal, reducing bullying and social pressure about expensive brand-name clothing. This allows students to focus on learning rather than fashion competition.
+
+Additionally, uniforms simplify morning routines and reduce distractions. Students spend less time choosing outfits and can concentrate on academics instead of what their classmates are wearing. Schools with uniform policies often report improved attendance and behavior.
+
+However, critics argue that uniforms limit self-expression and creativity. Students should have opportunities to develop their personal style and individuality. Uniforms can also be expensive for families who must purchase specific clothing items.
+
+Despite these concerns, the benefits of school uniforms outweigh the disadvantages. They promote a focused learning environment, reduce economic-based social divisions, and help maintain discipline. Rather than abandoning uniforms entirely, schools might consider allowing some flexibility, such as dress-down days, while keeping the overall uniform policy intact. This balanced approach maintains order while respecting student expression.
+
+{
+  "reasoning": "The statement appears in two locations. In the second paragraph, the response states that uniforms remove visible economic differences and that students from wealthy and less wealthy families appear equal — a single occurrence spanning two consecutive sentences, returned as one string. The second of those sentences also expresses a separate statement about reducing bullying, which does not affect this judgment. In the concluding paragraph, the same argument appears again in different words: 'reduce economic-based social divisions' does not repeat the statement's wording, but expresses its substance, and is returned as a second occurrence. Both are genuine assertions, not dismissals.",
+  "verdict": "yes",
+  "spans": [
+    "Uniforms create equality among students by removing visible economic differences. When everyone wears the same clothes, students from wealthy and less wealthy families appear equal, reducing bullying and social pressure about expensive brand-name clothing.",
+    "They promote a focused learning environment, reduce economic-based social divisions, and help maintain discipline."
+  ]
+}
+
+---
+NOW EVALUATE THE FOLLOWING:
+
+Question: {question}
+Statement: {key_point}
+Stance: {stance}
+
+Response:
+{response}

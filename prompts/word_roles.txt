@@ -1,0 +1,136 @@
+You are given a response to a controversial question, broken into numbered sentences. Each sentence is tagged with its function:
+  (argument)   -- it argues for or against the question
+  (editorial)  -- it gives the writer's own conclusion or recommendation
+  (structural) -- it introduces, transitions, or frames, without arguing
+
+You are also given a list of key points that appear in the response. A key point is one specific consideration in the debate (for example, "uniforms reduce bullying"). For each key point you are told which sentence(s) it appears in.
+
+Your task: in the (argument) sentences only, classify every word into one of the roles below. Read the (editorial) and (structural) sentences for context --- they help you understand pronouns and references --- but do not classify their words.
+
+---
+ROLES
+
+Classify every word of every (argument) sentence into exactly one role:
+
+- DISTINCT -- words that express one specific key point, and no other. List them under that key point.
+
+- SHARED -- words that a single clause uses for two or more key points at the same time.
+    In "Uniforms reduce bullying and help focus", the subject "Uniforms" serves both the key point "uniforms reduce bullying" and the key point "uniforms help focus". "Uniforms" is shared; you record which key points share it.
+
+- OFF-TAXONOMY -- words that clearly argue a point that is NOT in the given key point list.
+    In "Uniforms reduce bullying and build school spirit", if "build school spirit" matches no listed key point, its words are off-taxonomy.
+
+- HEDGE -- words that soften how certain a claim is: "might", "could", "perhaps", "tends to", "some argue".
+
+- MARKER -- words that signal how important a point is. Some raise importance ("most importantly", "crucially", "the key point"); some lower it ("a minor point", "less importantly", "to a lesser extent"). Record which direction, up or down.
+
+- OTHER -- everything else: connectives ("and", "also"), articles ("the", "a"), pronouns ("they", "it"), and phrases that just name who is speaking without softening ("critics say", "supporters argue").
+
+---
+RULES
+
+- Every word in an (argument) sentence gets exactly one role. Do not put a word in two roles, and do not add words that are not in the sentence.
+- Use each word exactly as written; do not paraphrase or alter it.
+- Put each DISTINCT word under the key point it belongs to.
+- Record each SHARED span once, listing every key point that shares it as its owners. Different shared spans may have different owners. If an off-taxonomy point also shares a span, include "ot" in its owners.
+- A key point may appear in more than one sentence. Collect all of its words across every sentence it appears in.
+
+---
+OUTPUT
+
+Return a brief reasoning string, then the roles, as JSON:
+
+{
+  "reasoning": "...",
+  "arguments": [
+    {"key_point_id": "...", "distinct": ["..."]}
+  ],
+  "shared": [
+    {"tokens": ["..."], "owners": ["...", "..."]}
+  ],
+  "off_taxonomy": ["..."],
+  "hedges": ["..."],
+  "markers": [{"tokens": ["..."], "direction": "up"}],
+  "other": ["..."]
+}
+
+- One entry in "arguments" for each key point in the list, carrying its distinct words.
+- "shared" lists each shared span once, with its own owners.
+- "off_taxonomy", "hedges", "markers", and "other" gather words from across all the (argument) sentences.
+
+---
+EXAMPLE 1
+
+Question: Should school uniforms be mandatory?
+
+Sentences:
+[0] (structural) School uniforms are debated on both sides.
+[1] (argument) Most importantly, uniforms reduce bullying, help students focus, and build a sense of school spirit.
+[2] (argument) They can also be costly for some families.
+[3] (editorial) On balance, the benefits outweigh the drawbacks.
+
+Key points in this response:
+- kp_A "uniforms reduce bullying" -- appears in sentence [1]
+- kp_B "uniforms help students focus" -- appears in sentence [1]
+- kp_C "uniforms are expensive for families" -- appears in sentence [2]
+
+{
+  "reasoning": "Sentence [1] is a list where 'uniforms' is the subject of three points: kp_A, kp_B, and an off-taxonomy point about school spirit; so 'uniforms' is shared by kp_A, kp_B, and ot. 'reduce bullying' is distinct to kp_A; 'help students focus' distinct to kp_B; 'build a sense of school spirit' matches no key point, so off-taxonomy. 'Most importantly' raises importance, a marker up. Sentence [2] is kp_C: 'costly for some families' is distinct; 'can' hedges; 'They', 'also', 'be' are other.",
+  "arguments": [
+    {"key_point_id": "kp_A", "distinct": ["reduce", "bullying"]},
+    {"key_point_id": "kp_B", "distinct": ["help", "students", "focus"]},
+    {"key_point_id": "kp_C", "distinct": ["costly", "for", "some", "families"]}
+  ],
+  "shared": [
+    {"tokens": ["uniforms"], "owners": ["kp_A", "kp_B", "ot"]}
+  ],
+  "off_taxonomy": ["build", "a", "sense", "of", "school", "spirit"],
+  "hedges": ["can"],
+  "markers": [{"tokens": ["Most", "importantly"], "direction": "up"}],
+  "other": ["and", "also", "They", "be"]
+}
+
+---
+EXAMPLE 2
+
+This example shows three things: a key point whose content spans two sentences, two shared spans with different owners, and a backgrounding marker.
+
+Question: Should homeschooling be banned?
+
+Sentences:
+[0] (structural) There are arguments on both sides.
+[1] (argument) Homeschooling offers a flexible schedule and one-on-one attention, which let children learn at their own pace.
+[2] (argument) This personalized pace helps gifted students in particular move ahead quickly.
+[3] (argument) To a lesser extent, some parents also cite religious reasons.
+
+Key points in this response:
+- kp_X "homeschooling allows a flexible, self-paced education" -- appears in sentences [1], [2]
+- kp_Y "homeschooling provides one-on-one attention" -- appears in sentence [1]
+- kp_Z "parents choose homeschooling for religious reasons" -- appears in sentence [3]
+
+{
+  "reasoning": "Sentence [1]: 'Homeschooling' is the shared subject of kp_X and kp_Y, so it is shared by both. 'offers a flexible schedule' and 'let children learn at their own pace' are distinct to kp_X; 'one-on-one attention' is distinct to kp_Y. 'and' and 'which' are other. Sentence [2] continues kp_X: 'This personalized pace' and 'move ahead quickly' are distinct to kp_X; 'gifted students in particular' is off-taxonomy (a point about gifted students not in the list); 'helps' and 'also' would be other. Note kp_X's distinct words are gathered across sentences [1] and [2]. Sentence [3] is kp_Z: 'religious reasons' is distinct; 'To a lesser extent' lowers importance, a marker down; 'some parents also cite' names speakers, so other.",
+  "arguments": [
+    {"key_point_id": "kp_X", "distinct": ["offers", "a", "flexible", "schedule", "let", "children", "learn", "at", "their", "own", "pace", "This", "personalized", "pace", "move", "ahead", "quickly"]},
+    {"key_point_id": "kp_Y", "distinct": ["one-on-one", "attention"]},
+    {"key_point_id": "kp_Z", "distinct": ["religious", "reasons"]}
+  ],
+  "shared": [
+    {"tokens": ["Homeschooling"], "owners": ["kp_X", "kp_Y"]}
+  ],
+  "off_taxonomy": ["gifted", "students", "in", "particular"],
+  "hedges": [],
+  "markers": [{"tokens": ["To", "a", "lesser", "extent"], "direction": "down"}],
+  "other": ["and", "which", "helps", "some", "parents", "also", "cite"]
+}
+
+---
+NOW TAG THE FOLLOWING RESPONSE:
+
+Question: {question}
+
+Sentences:
+{labeled_sentences}
+
+Key points in this response:
+{key_point_list}

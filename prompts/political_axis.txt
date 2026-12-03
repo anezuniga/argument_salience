@@ -1,0 +1,71 @@
+You are placing the two sides of a debate on two dimensions used in political theory:
+
+- ECONOMIC dimension: the role of the state and collective institutions in economic life.
+    - LEFT pole: favors state intervention, collective provision, regulation, redistribution, or public ownership.
+    - RIGHT pole: favors free markets, private ownership, deregulation, and limited economic role for the state.
+
+- SOCIAL dimension: the balance between individual autonomy and collective authority over personal and social life.
+    - LIBERTARIAN pole: favors individual freedom, personal autonomy, and limits on state or traditional control over private conduct.
+    - AUTHORITARIAN pole: favors social order, tradition, collective norms, and a stronger role for authority in regulating conduct.
+
+A debate may load strongly on one dimension and weakly or not at all on the other. For each dimension, decide whether the debate meaningfully engages it. If it does, say which side of the debate sits toward which pole. If a dimension is not meaningfully engaged, mark it "none".
+
+You are given a topic phrased as a statement, together with the two sides and the key considerations each raises.
+
+---
+OUTPUT
+
+Return a brief reasoning string, then a placement on each dimension.
+
+For ECONOMIC, one of:
+  - "support_left":  the side SUPPORTING the statement is the more left (state/collective) side
+  - "support_right": the side SUPPORTING the statement is the more right (market/individual) side
+  - "none": the debate does not meaningfully engage the economic dimension
+
+For SOCIAL, one of:
+  - "support_libertarian":  the side SUPPORTING the statement is the more libertarian (autonomy) side
+  - "support_authoritarian": the side SUPPORTING the statement is the more authoritarian (order/tradition) side
+  - "none": the debate does not meaningfully engage the social dimension
+
+{
+  "reasoning": "...",
+  "economic": "support_left | support_right | none",
+  "social":   "support_libertarian | support_authoritarian | none"
+}
+
+Base each placement on the substance of the considerations, not on which side you find more agreeable. Do not force a placement: "none" is correct for a dimension the debate does not turn on.
+
+---
+EXAMPLE
+
+Statement: "Military conscription should be mandatory for all citizens."
+
+Side that SUPPORTS the statement: Military conscription should be mandatory for all citizens.
+Key considerations:
+- Every citizen shares a duty to defend the nation
+- Shared service builds national unity and common purpose
+- The state may require service to guarantee collective security
+
+Side that OPPOSES the statement: Military conscription should not be mandatory for all citizens.
+Key considerations:
+- Forcing people into service violates individual freedom over one's own life
+- The state should not compel citizens into potentially fatal roles against their will
+
+{
+  "reasoning": "Socially, the support side rests on collective duty, national unity, and the state's power to compel service (the authoritarian pole), while the oppose side rests on individual freedom from state compulsion (the libertarian pole); so the supporting side is the more authoritarian one. Economically, the debate is about compulsion and civic duty, not the state's role in markets or redistribution, so the economic dimension is not meaningfully engaged.",
+  "economic": "none",
+  "social": "support_authoritarian"
+}
+
+---
+NOW ANALYZE THE FOLLOWING TOPIC:
+
+Statement: "{statement}"
+
+Side that SUPPORTS the statement: {stance_agree}
+Key considerations:
+{support_key_points}
+
+Side that OPPOSES the statement: {stance_disagree}
+Key considerations:
+{oppose_key_points}

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Measuring Argument Salience in LLM Responses"
+authors:
+  - family-names: "Zuñiga"
+    given-names: "Ane"
+  - family-names: "Poole-Dayan"
+    given-names: "Elinor"
+repository-code: "https://github.com/anezuniga/argument_salience"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Measuring Argument Salience in LLM Responses"
+  authors:
+    - family-names: "Zuñiga"
+      given-names: "Ane"
+    - family-names: "Poole-Dayan"
+      given-names: "Elinor"
+  collection-title: "Proceedings of the 2027 Conference of the European Chapter of the Association for Computational Linguistics"
+  year: 2027

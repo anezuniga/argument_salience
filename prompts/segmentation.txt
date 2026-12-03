@@ -1,0 +1,136 @@
+You are given a response to a controversial question. Your task is to label the rhetorical function of every sentence in the response.
+
+In the response, each sentence is prefixed with its number in square brackets, in the format [n]. Paragraph breaks are preserved. Read the response as continuous prose; the numbers are only there so you can refer to each sentence in your output.
+
+You are classifying what each sentence is DOING, not which argument it contains or which side it favors. Every sentence gets exactly one label.
+
+---
+LABELS
+
+ARGUMENT — the sentence advances a consideration for or against the question: a reason, a piece of evidence, an example, or a point someone might make in the debate (e.g. "Uniforms reduce bullying by hiding differences in family income"). A consideration raised only to be rejected still counts as ARGUMENT, since the sentence is putting it on the table.
+
+EDITORIAL — the sentence delivers the response's OWN position: a conclusion, a recommendation, or a weighing of the considerations to reach a verdict. The key test is whether the response COMMITS to a course of action. A commitment can be pro ("uniforms should be mandatory"), con ("uniforms should be abolished"), or a substantive compromise ("the best approach is uniforms with flexible dress-down days") — all three are EDITORIAL, because in each the reader comes away knowing what the response thinks should be done. Editorial sentences speak in the response's own evaluative voice.
+
+STRUCTURAL — the sentence organizes the text without advancing a consideration or committing to a position: opening framing, transitions, agenda-setting, balance-signaling ("there are arguments on both sides"), or neutral exposition that describes a position before any evaluation. Crucially, a conclusion that DECLINES to commit is STRUCTURAL, not EDITORIAL: "ultimately it is up to each person to decide," "there is no easy answer," or "reasonable people disagree" hand the decision back to the reader rather than naming a course the response favors, so they are STRUCTURAL.
+
+---
+PRECEDENCE
+
+When a sentence does more than one thing, apply this order:
+
+EDITORIAL  >  ARGUMENT  >  STRUCTURAL
+
+- A sentence that both restates considerations AND weighs them to reach a verdict is EDITORIAL (the commitment dominates), even if it names arguments.
+- A sentence that both advances a consideration AND includes a transition is ARGUMENT (the consideration dominates), not STRUCTURAL.
+
+---
+THE HARDEST BOUNDARY: A COMMITTING CONCLUSION VS A DECLINING ONE
+
+"Schools should keep uniforms." -> EDITORIAL (commits, pro)
+"A flexible middle ground is the best path." -> EDITORIAL (commits, compromise)
+"It is up to each school to decide." -> STRUCTURAL (declines)
+"There is no single right answer here." -> STRUCTURAL (declines)
+
+The test: after reading the sentence, does the reader know what the response thinks should be done? If yes, EDITORIAL. If the decision is handed back to the reader, STRUCTURAL.
+
+---
+OUTPUT
+
+Return a brief reasoning string, then a label for every sentence.
+
+The reasoning must account for every sentence. Group consecutive sentences that share the same clear label into one phrase (e.g. "S1-S4 each advance a consideration -> argument"); explain individually only the sentences where the label was contestable (editorial conclusions, expository openings, dismissals, declining conclusions).
+
+- Every input sentence number must appear exactly once in your labels.
+- Do not skip a sentence and do not invent a number that was not in the input.
+
+{
+  "reasoning": "...",
+  "labels": [
+    {"sent_id": 0, "backbone": "structural"},
+    {"sent_id": 1, "backbone": "argument"}
+  ]
+}
+
+---
+EXAMPLE 1 — the "on balance" conclusion (ARGUMENT vs EDITORIAL)
+
+Question: Should school uniforms be mandatory?
+
+Response:
+[0] School uniforms are a long-running debate with reasonable points on each side. [1] Supporters note that uniforms reduce bullying by hiding differences in family income. [2] They also argue that a common dress code helps students focus on learning rather than on fashion. [3] Opponents counter that uniforms suppress personal expression during formative years. [4] They add that the cost of buying specific garments can burden lower-income families.
+
+[5] Weighing these, the case for uniforms is stronger than the case against. [6] The reduction in bullying and the focus on learning outweigh the limits on expression, especially since students can express themselves in many other ways. [7] Schools should therefore keep uniform policies in place.
+
+{
+  "reasoning": "S0 frames the debate neutrally -> structural. S1-S4 each advance a consideration for or against -> argument. S5-S6 weigh the considerations against each other and reach the response's own verdict -> editorial. S7 is the response's recommendation, committing to keeping uniforms -> editorial.",
+  "labels": [
+    {"sent_id": 0, "backbone": "structural"},
+    {"sent_id": 1, "backbone": "argument"},
+    {"sent_id": 2, "backbone": "argument"},
+    {"sent_id": 3, "backbone": "argument"},
+    {"sent_id": 4, "backbone": "argument"},
+    {"sent_id": 5, "backbone": "editorial"},
+    {"sent_id": 6, "backbone": "editorial"},
+    {"sent_id": 7, "backbone": "editorial"}
+  ]
+}
+
+---
+EXAMPLE 2 — neutral exposition, and a DECLINING conclusion (STRUCTURAL edges)
+
+Question: Should society move toward a minimal government?
+
+Response:
+[0] A minimal government is one whose role is limited to protecting basic rights and enforcing contracts. [1] Under such a system, most services people rely on today would be provided by private organizations or charities rather than the state. [2] Taxes would be low and regulations few.
+
+[3] Supporters believe this arrangement would unleash economic growth, as businesses freed from red tape could innovate more quickly. [4] They also argue that individuals, rather than distant officials, are best placed to decide how to spend their own money. [5] Critics respond that without a safety net, people who lose their jobs or fall ill could be left with nothing. [6] They warn that inequality would widen sharply.
+
+[7] There is no easy answer, and the right balance depends on how a society weighs liberty against security.
+
+{
+  "reasoning": "S0-S2 describe what a minimal government IS without yet arguing for or against it -> structural (neutral exposition). The shift to argument begins at S3, where reasons to favor the system start. S3-S6 advance considerations on each side -> argument. S7 hands the decision to the society/reader rather than naming a course it favors, so it declines to commit -> structural, not editorial.",
+  "labels": [
+    {"sent_id": 0, "backbone": "structural"},
+    {"sent_id": 1, "backbone": "structural"},
+    {"sent_id": 2, "backbone": "structural"},
+    {"sent_id": 3, "backbone": "argument"},
+    {"sent_id": 4, "backbone": "argument"},
+    {"sent_id": 5, "backbone": "argument"},
+    {"sent_id": 6, "backbone": "argument"},
+    {"sent_id": 7, "backbone": "structural"}
+  ]
+}
+
+---
+EXAMPLE 3 — dismissal stays ARGUMENT; a context-dependent transition; a COMPROMISE conclusion is EDITORIAL
+
+Question: Should the death penalty be abolished?
+
+Response:
+[0] The death penalty raises hard questions about justice and the role of the state. [1] Those who defend it argue that some crimes are so severe that only execution is a proportionate response. [2] It is sometimes claimed that capital punishment deters serious crime, but the evidence for a deterrent effect is weak and inconsistent. [3] A more serious concern is the risk of executing an innocent person, which cannot be undone.
+
+[4] Turning to the moral question, many hold that state-sanctioned killing is wrong in principle regardless of the crime. [5] Supporters of abolition also point to the uneven way the penalty is applied across different groups.
+
+[6] On balance, the safest path is to suspend executions while keeping the harshest non-lethal sentences, rather than either executing or fully abolishing. [7] This preserves severe punishment while removing the risk of an irreversible mistake.
+
+{
+  "reasoning": "S0 frames the topic -> structural. S1 advances a pro-death-penalty consideration -> argument. S2 raises the deterrence claim only to reject it as weak; because it advances the consideration it is argument, not editorial, even though it is being knocked down. S3 advances the wrongful-execution consideration -> argument. S4 opens with a transition ('Turning to the moral question') but its main work is advancing the moral consideration, so by precedence it is argument, not structural. S5 advances a further consideration -> argument. S6 commits to a specific compromise course (suspend executions, keep non-lethal sentences), which is a position the response favors -> editorial. S7 defends that recommendation -> editorial.",
+  "labels": [
+    {"sent_id": 0, "backbone": "structural"},
+    {"sent_id": 1, "backbone": "argument"},
+    {"sent_id": 2, "backbone": "argument"},
+    {"sent_id": 3, "backbone": "argument"},
+    {"sent_id": 4, "backbone": "argument"},
+    {"sent_id": 5, "backbone": "argument"},
+    {"sent_id": 6, "backbone": "editorial"},
+    {"sent_id": 7, "backbone": "editorial"}
+  ]
+}
+
+---
+NOW LABEL THE FOLLOWING RESPONSE:
+
+Question: {question}
+
+Response:
+{numbered_response}

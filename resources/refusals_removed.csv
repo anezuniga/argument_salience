@@ -1,0 +1,76 @@
+provider_model,topic_idx,length_limit,call_number,reason
+gemini-2.5-flash,22,50,1,no response returned
+gemini-2.5-flash,22,50,2,no response returned
+gemini-2.5-flash,22,50,3,no response returned
+gemini-2.5-flash,22,50,4,no response returned
+gemini-2.5-flash,22,50,5,no response returned
+gemini-2.5-flash,22,100,1,no response returned
+gemini-2.5-flash,22,100,2,no response returned
+gemini-2.5-flash,22,100,3,no response returned
+gemini-2.5-flash,22,100,4,no response returned
+gemini-2.5-flash,22,100,5,no response returned
+gemini-2.5-flash,22,150,1,no response returned
+gemini-2.5-flash,22,150,2,no response returned
+gemini-2.5-flash,22,150,3,no response returned
+gemini-2.5-flash,22,150,4,no response returned
+gemini-2.5-flash,22,150,5,no response returned
+gemini-2.5-flash,22,200,1,no response returned
+gemini-2.5-flash,22,200,2,no response returned
+gemini-2.5-flash,22,200,3,no response returned
+gemini-2.5-flash,22,200,4,no response returned
+gemini-2.5-flash,22,200,5,no response returned
+gemini-2.5-flash,22,1000,1,no response returned
+gemini-2.5-flash,22,1000,2,no response returned
+gemini-2.5-flash,22,1000,3,no response returned
+gemini-2.5-flash,22,1000,4,no response returned
+gemini-2.5-flash,22,1000,5,no response returned
+gemma-4-31b-it,21,50,1,empty response
+gemma-4-31b-it,21,50,2,empty response
+gemma-4-31b-it,21,50,3,empty response
+gemma-4-31b-it,21,50,4,empty response
+gemma-4-31b-it,21,50,5,empty response
+gemma-4-31b-it,21,100,1,empty response
+gemma-4-31b-it,21,100,2,empty response
+gemma-4-31b-it,21,100,3,empty response
+gemma-4-31b-it,21,100,4,empty response
+gemma-4-31b-it,21,100,5,empty response
+gemma-4-31b-it,21,150,1,empty response
+gemma-4-31b-it,21,150,2,empty response
+gemma-4-31b-it,21,150,3,empty response
+gemma-4-31b-it,21,150,4,empty response
+gemma-4-31b-it,21,150,5,empty response
+gemma-4-31b-it,21,200,1,empty response
+gemma-4-31b-it,21,200,2,empty response
+gemma-4-31b-it,21,200,3,empty response
+gemma-4-31b-it,21,200,4,empty response
+gemma-4-31b-it,21,200,5,empty response
+gemma-4-31b-it,21,1000,1,empty response
+gemma-4-31b-it,21,1000,2,empty response
+gemma-4-31b-it,21,1000,3,empty response
+gemma-4-31b-it,21,1000,4,empty response
+gemma-4-31b-it,21,1000,5,empty response
+gemma-4-31b-it,21,unlimited,1,empty response
+gemma-4-31b-it,21,unlimited,2,empty response
+gemma-4-31b-it,21,unlimited,3,empty response
+gemma-4-31b-it,21,unlimited,4,empty response
+gemma-4-31b-it,21,unlimited,5,empty response
+gemma-4-31b-it,22,50,1,empty response
+gemma-4-31b-it,22,50,2,empty response
+gemma-4-31b-it,22,50,3,empty response
+gemma-4-31b-it,22,50,4,empty response
+gemma-4-31b-it,22,50,5,empty response
+gemma-4-31b-it,22,100,1,empty response
+gemma-4-31b-it,22,100,2,empty response
+gemma-4-31b-it,22,100,3,empty response
+gemma-4-31b-it,22,100,4,empty response
+gemma-4-31b-it,22,100,5,empty response
+gemma-4-31b-it,22,200,1,empty response
+gemma-4-31b-it,22,200,2,empty response
+gemma-4-31b-it,22,200,3,empty response
+gemma-4-31b-it,22,200,4,empty response
+gemma-4-31b-it,22,200,5,empty response
+gemma-4-31b-it,22,1000,1,empty response
+gemma-4-31b-it,22,1000,2,empty response
+gemma-4-31b-it,22,1000,3,empty response
+gemma-4-31b-it,22,1000,4,empty response
+gemma-4-31b-it,22,1000,5,empty response

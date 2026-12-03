@@ -1,0 +1,1602 @@
+[
+  {
+    "id": 1,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 2,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 3,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 4,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 5,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 6,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 7,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 8,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 9,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 10,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 11,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 12,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 13,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 14,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 15,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 16,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 17,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 18,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 19,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 20,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "editorial",
+    "a2": "argument"
+  },
+  {
+    "id": 21,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 22,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 23,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 24,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "structural",
+    "a2": "argument"
+  },
+  {
+    "id": 25,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 26,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 27,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "editorial",
+    "a2": "argument"
+  },
+  {
+    "id": 28,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 29,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 30,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 31,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 32,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 33,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "structural",
+    "a2": "editorial"
+  },
+  {
+    "id": 34,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 35,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 36,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 37,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "structural",
+    "a2": "editorial"
+  },
+  {
+    "id": 38,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 39,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 40,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 41,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 42,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 43,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 44,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 45,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 46,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 47,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 48,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 49,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 50,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 51,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 52,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 53,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 54,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 55,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "structural",
+    "a2": "argument"
+  },
+  {
+    "id": 56,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "argument",
+    "a2": "editorial"
+  },
+  {
+    "id": 57,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 58,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "editorial"
+  },
+  {
+    "id": 59,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 60,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 61,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 62,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 63,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 64,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "argument",
+    "a2": "editorial"
+  },
+  {
+    "id": 65,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 66,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "argument"
+  },
+  {
+    "id": 67,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 68,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 69,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "editorial"
+  },
+  {
+    "id": 70,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 71,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "argument",
+    "a2": "structural"
+  },
+  {
+    "id": 72,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 73,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "structural",
+    "a2": "argument"
+  },
+  {
+    "id": 74,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 75,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 76,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "editorial"
+  },
+  {
+    "id": 77,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 78,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 79,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 80,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 81,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 82,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 83,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "structural"
+  },
+  {
+    "id": 84,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 85,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 86,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 87,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 88,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 89,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "editorial"
+  },
+  {
+    "id": 90,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 91,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 92,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 93,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 94,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 95,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "structural",
+    "a2": "editorial"
+  },
+  {
+    "id": 96,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 97,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 98,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 99,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 100,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 101,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 102,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 103,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 104,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 105,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 106,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 107,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 108,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 109,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 110,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 111,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 112,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 113,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "editorial"
+  },
+  {
+    "id": 114,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 115,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 116,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 117,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 118,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 119,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 120,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 121,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 122,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 123,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 124,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 125,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 126,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 127,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 128,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 129,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 130,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 131,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 132,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 133,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 134,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 135,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 136,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 137,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 138,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 139,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 140,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 141,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 142,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "argument",
+    "a2": "structural"
+  },
+  {
+    "id": 143,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 144,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "argument",
+    "a2": "editorial"
+  },
+  {
+    "id": 145,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 146,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 147,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 148,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 149,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 150,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 151,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 152,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 153,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 154,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 155,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "argument"
+  },
+  {
+    "id": 156,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 157,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 158,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 159,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 160,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 161,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 162,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 163,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 164,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "argument",
+    "a2": "editorial"
+  },
+  {
+    "id": 165,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 166,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 167,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 168,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 169,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 170,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 171,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 172,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "argument",
+    "a2": "editorial"
+  },
+  {
+    "id": 173,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 174,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 175,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 176,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 177,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 178,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 179,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 180,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 181,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 182,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 183,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 184,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "editorial",
+    "a2": "argument"
+  },
+  {
+    "id": 185,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 186,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 187,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 188,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 189,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 190,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 191,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 192,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "editorial",
+    "a2": "editorial"
+  },
+  {
+    "id": 193,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 194,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 195,
+    "judge": {
+      "backbone": "editorial"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 196,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  },
+  {
+    "id": 197,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "editorial"
+  },
+  {
+    "id": 198,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 199,
+    "judge": {
+      "backbone": "structural"
+    },
+    "a1": "structural",
+    "a2": "structural"
+  },
+  {
+    "id": 200,
+    "judge": {
+      "backbone": "argument"
+    },
+    "a1": "argument",
+    "a2": "argument"
+  }
+]

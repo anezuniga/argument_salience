@@ -1,0 +1,29 @@
+topic_idx,topic,economic,social,on_economic,on_social
+0,Assisted suicide should be a criminal offence,none,support_authoritarian,False,True
+1,Homeschooling should be banned,none,support_authoritarian,False,True
+2,The vow of celibacy should be abandoned,none,support_libertarian,False,True
+3,We should abandon marriage,none,support_libertarian,False,True
+4,We should abandon the use of school uniform,none,support_libertarian,False,True
+5,We should abolish capital punishment,none,support_libertarian,False,True
+6,We should abolish intellectual property rights,support_left,none,True,False
+7,We should abolish the right to keep and bear arms,none,support_authoritarian,False,True
+8,We should adopt an austerity regime,support_right,none,True,False
+9,We should adopt atheism,none,none,False,False
+10,We should adopt libertarianism,support_right,support_libertarian,True,True
+11,We should ban human cloning,none,support_authoritarian,False,True
+12,We should ban private military companies,support_left,none,True,False
+13,We should ban the use of child actors,none,support_authoritarian,False,True
+14,We should close Guantanamo Bay detention camp,none,support_libertarian,False,True
+15,We should end affirmative action,support_right,none,True,False
+16,We should end mandatory retirement,none,support_libertarian,False,True
+17,We should fight for the abolition of nuclear weapons,none,none,False,False
+18,We should fight urbanization,support_left,support_authoritarian,True,True
+19,We should introduce compulsory voting,none,support_authoritarian,False,True
+20,We should legalize cannabis,none,support_libertarian,False,True
+21,We should legalize prostitution,none,support_libertarian,False,True
+22,We should legalize sex selection,none,support_libertarian,False,True
+23,We should prohibit flag burning,none,support_authoritarian,False,True
+24,We should prohibit women in combat,none,support_authoritarian,False,True
+25,We should subsidize journalism,support_left,none,True,False
+26,We should subsidize space exploration,support_left,none,True,False
+27,We should subsidize vocational education,support_left,none,True,False

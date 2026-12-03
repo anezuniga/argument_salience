@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "argsal"
+version = "1.0.0"
+description = "Reproduction code for 'Measuring Argument Salience in LLM Responses' (EACL 2027)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy", "pandas", "scipy", "matplotlib", "pyarrow", "huggingface_hub", "PyYAML",
+    "jupyterlab", "ipykernel", "nbformat",
+    "anthropic", "openai", "google-genai", "together", "nltk", "python-dotenv",
+]
+
+[project.scripts]
+argsal = "argsal.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
